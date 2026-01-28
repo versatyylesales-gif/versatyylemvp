@@ -39,6 +39,17 @@ export default function Navigation() {
                 Wars
               </Link>
 
+              <Link
+                href="/editor-wars"
+                className={`px-3 py-2 rounded-md text-sm font-medium ${
+                  isActive('/editor-wars')
+                    ? 'bg-indigo-50 text-indigo-600'
+                    : 'text-gray-700 hover:bg-gray-50'
+                }`}
+              >
+                Editor Wars
+              </Link>
+
               {profile?.is_admin && (
                 <Link
                   href="/admin"
